@@ -82,5 +82,5 @@ dependencies {
     // implementation("com.amplifyframework:aws-api:2.14.5")
     // implementation("com.amplifyframework:core:2.14.5")
 
-    implementation("org.bouncycastle:bcprov-jdk15on:1.70")
+    implementation("org.bouncycastle:bcprov-jdk18on:1.80")
 }
